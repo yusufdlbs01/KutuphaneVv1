@@ -29,5 +29,10 @@ namespace KutuphaneV1
             frmYazarEkle  frmYzrEkle= new frmYazarEkle();
             frmYzrEkle.ShowDialog();
         }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+            //hasajjdfg
+        }
     }
 }
